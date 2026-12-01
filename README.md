@@ -12,15 +12,13 @@
 
 Does Gemini / ChatGPT / Perplexity mention your site — or your competitors — when people ask "best X for Y"? This free, open-source tracker runs 10–50 prompts against an AI answer engine, records whether and how your brand is mentioned, charts the trend over time, and audits your pages for citation-readiness. It uses your own free-tier Gemini key. No server, no subscription — results live in a local SQLite database.
 
-![Mention rate over runs for toolenix.com](sample_data/sample_output/trend.svg)
-
 ## Try it now
 
 **Live sample report:** [see a real report for toolenix.com](https://mrabr381.github.io/geo-visibility-checker/sample_data/sample_output/) — mentioned in **4 of 10 prompts (40%)**. And the citation audit on the live site, for real: **https://toolenix.com: 100/100 — A, well set up for AI citation** (all 8 checks passed — see [`sample_data/sample_output/audit.md`](sample_data/sample_output/audit.md)).
 
-![Live demo — the GEO Visibility Checker homepage](assets/screenshot.png)
+![Live demo — sample audit report for toolenix.com (40.0% mention rate, 100/100 grade A)](assets/screenshot.png)
 
-*Screenshot of the live site — hero, mention-rate trend chart for toolenix.com (4 of 10 prompts, 40%), and the full tool overview.*
+*Screenshot of the live sample report for toolenix.com — per-prompt results, mention-rate trend chart (40.0%), and the citation-readiness audit (100/100, grade A).*
 
 **Web app — 1-click deploy (repo owner):** [share.streamlit.io](https://share.streamlit.io) → Create app → repo `mrabr381/geo-visibility-checker`, branch `main`, file `app.py` → Deploy. No key needed for sample mode; optional `GEMINI_API_KEY` in Secrets for live runs.
 
